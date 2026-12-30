@@ -1,3 +1,3 @@
-# gitdemo \n 
+# gitdemo 
 <br>
 this is my demo repo
